@@ -15,13 +15,13 @@
 3. **bobwm** — the window manager / shell layer, built on bobtk; home of the Explorer redo's shell surface, behind a clean-room wall (the private Explorer corpora — 19045 and 26100, Ghidra-complete and decomp-tested Dec 20, 2026 — never enter any repository).
 4. **bobos** — the secure OS: shell = bobwm, toolkit = bobtk, systems language = blang.
 
-**boblibs** is the general library of the family — **name settled by Robert on Dec 30, 2026**: boblibs (general) and **bobsgamelibs** (the game library, renamed from bobgamelib the same day), both inside BDK. The Dec 22, 2026 architecture spec defines the system: the category family below as its reference stratum (S1), a contract layer (S2 — **authorized Dec 30, 2026**; its home is the `boblibs` repository, first contract landed) and combination manifests/profiles (S3: engine 2D / 2.5D / 3D / photorealistic) above it.
+**boblibs** is the general library of the family — **name settled by Robert on Dec 30, 2026**: boblibs (general) and **bobgamelibs** (the game library, renamed from bobgamelib the same day), both inside BDK. The Dec 22, 2026 architecture spec defines the system: the category family below as its reference stratum (S1), a contract layer (S2 — **authorized Dec 30, 2026**; its home is the `boblibs` repository, first contract landed) and combination manifests/profiles (S3: engine 2D / 2.5D / 3D / photorealistic) above it.
 
 ## The library family (25 category repos + bobcoin + bobui)
 
 One repo per domain, each combining that domain's major libraries as pinned reference submodules — "the libs for the other software eventually":
 
-bobmath · bobtoolkit · bobsound · bobgpu · bobsgamelibs · bobnet · bobzip · bobcrypt · bobgfx · bobdb · bobai · bobmedia · bobdoc · bobtest · bobbuild · bobdemo · bobcodec · bobimage · bobfont · bobtext · bobkernel · bobdriver · bobprint · bobmem · bobgl — plus **bobcoin** (UnitedBeatsLLC; the meme-token experiment, a family member by Robert's direction, not a library) and **bobui** (the bobtk line's display name, not a separate repo).
+bobmath · bobtoolkit · bobsound · bobgpu · bobgamelibs · bobnet · bobzip · bobcrypt · bobgfx · bobdb · bobai · bobmedia · bobdoc · bobtest · bobbuild · bobdemo · bobcodec · bobimage · bobfont · bobtext · bobkernel · bobdriver · bobprint · bobmem · bobgl — plus **bobcoin** (UnitedBeatsLLC; the meme-token experiment, a family member by Robert's direction, not a library) and **bobui** (the bobtk line's display name, not a separate repo).
 
 ## Program record
 
